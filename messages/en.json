@@ -1,0 +1,12 @@
+{
+   "Globals": {
+    "home": "Home",
+    "Aboutus": "About",
+    "Clients": "Clients",
+    "ContactUs": "Contact",
+    "OurTeam": "Our Team",
+    "Services": "Services",
+    "Blogs": "Blogs",
+    "bookAppointment": "Book Appointment"
+  }
+}
